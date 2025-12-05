@@ -20,8 +20,6 @@ public class House {
         street = hstreet;
         typeOfBuilding = htypeBuild;
         tempOfOperation = htemp;
-
-
     }
     @Override
     public String toString() {
