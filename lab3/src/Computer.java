@@ -57,12 +57,16 @@ public class Computer {
     public void DimHardDrive(){
         System.out.println(hardDrive.getMbvalue());
     }
-    public void CompInfo(){
-        System.out.println(hardDrive.getMbvalue());
-        System.out.println(ram.getValue());
-        System.out.println(drive.getDiskovod());
-        System.out.println(handlesettle);
-        System.out.println(set);
+//    public void CompInfo(){
+//        System.out.println(hardDrive.getMbvalue());
+//        System.out.println(ram.getValue());
+//        System.out.println(drive.getDiskovod());
+//        System.out.println(handlesettle);
+//        System.out.println(set);
+//    }
+    @Override
+    public String toString() {
+        return "Computer{" + "drive=" + drive + ", hardDrive=" + hardDrive +  ", ram=" + ram + ", handlesettle=" + handlesettle + ", set=" + set + ", Benefit=" + Benefit + '}';
     }
 
 

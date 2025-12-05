@@ -19,7 +19,7 @@ public class Main {
                 case 2:
                     for( int i = 0; i < comps.size(); i++){
                         if(comps.get(i).getHandlesettle()){
-                            comps.get(i).CompInfo();
+                            System.out.println(comps.get(i));
                         }
                     }
                     break;
@@ -34,7 +34,7 @@ public class Main {
 
                         }
                     }
-                    comps.get(n).CompInfo();
+                    System.out.println(comps.get(n));
                     break;
 
                 case 4:
